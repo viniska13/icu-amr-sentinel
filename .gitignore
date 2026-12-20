@@ -1,5 +1,7 @@
-venv/
+﻿venv/
 __pycache__/
 *.pyc
+backup_*/
+*.bak
 .env
 .streamlit/secrets.toml

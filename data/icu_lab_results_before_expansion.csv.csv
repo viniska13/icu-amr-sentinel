@@ -1,0 +1,11 @@
+sample_id,patient_code,icu_unit,specimen_type,collection_date,report_date,organism,antibiotic,susceptibility
+S001,P001,Medical ICU,Blood,2026-09-01,2026-09-03,E_coli,Ceftriaxone,R
+S001,P001,Medical ICU,Blood,2026-09-01,2026-09-03,E_coli,Meropenem,S
+S002,P002,Medical ICU,Urine,2026-09-02,2026-09-04,E_coli,Ceftriaxone,S
+S002,P002,Medical ICU,Urine,2026-09-02,2026-09-04,E_coli,Meropenem,S
+S003,P003,Surgical ICU,Blood,2026-09-03,2026-09-05,Klebsiella_pneumoniae,Ceftriaxone,R
+S003,P003,Surgical ICU,Blood,2026-09-03,2026-09-05,Klebsiella_pneumoniae,Meropenem,R
+S004,P004,Medical ICU,Sputum,2026-09-04,2026-09-06,Klebsiella_pneumoniae,Ceftriaxone,R
+S004,P004,Medical ICU,Sputum,2026-09-04,2026-09-06,Klebsiella_pneumoniae,Meropenem,S
+S005,P005,Neuro ICU,Urine,2026-09-05,2026-09-07,Pseudomonas_aeruginosa,Cefepime,S
+S005,P005,Neuro ICU,Urine,2026-09-05,2026-09-07,Pseudomonas_aeruginosa,Meropenem,S

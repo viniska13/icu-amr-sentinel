@@ -1,0 +1,13 @@
+2026-10-21 13:52:41,818 | INFO | icu_amr_sentinel | task6_logging_test | {'component': 'validation'}
+2026-10-21 13:53:53,097 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-21 13:53:53,099 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}
+2026-10-21 13:54:11,062 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-21 13:54:11,063 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}
+2026-10-21 15:09:33,817 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-21 15:09:33,820 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}
+2026-10-21 15:09:53,851 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-21 15:09:53,851 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}
+2026-10-21 18:48:09,928 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-21 18:48:09,930 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}
+2026-10-22 19:26:56,391 | INFO | icu_amr_sentinel | safe_event | {'component': 'tests', 'record_count': 1}
+2026-10-22 19:26:56,392 | INFO | icu_amr_sentinel | unit_test_event | {'component': 'tests'}

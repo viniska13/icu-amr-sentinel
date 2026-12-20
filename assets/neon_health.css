@@ -1,0 +1,49 @@
+.stApp {
+    background-color: #eaf8f4;
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #052b2a 0%,
+        #063c3a 55%,
+        #087d6d 100%
+    );
+}
+
+[data-testid="stSidebar"] * {
+    color: #f2fffb !important;
+}
+
+[data-testid="stMetric"] {
+    background-color: #ffffff;
+    border: 1px solid #bfede1;
+    border-radius: 18px;
+    padding: 1rem;
+    box-shadow: 0 6px 20px rgba(5, 43, 42, 0.08);
+}
+
+h1,
+h2,
+h3 {
+    color: #063c3a !important;
+    font-weight: 800 !important;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(
+        90deg,
+        #00c896,
+        #18e6a4
+    );
+    color: #052b2a;
+    border: none;
+    border-radius: 12px;
+    font-weight: 800;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #bfede1;
+    border-radius: 14px;
+}

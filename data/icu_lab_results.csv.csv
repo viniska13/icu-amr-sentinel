@@ -1,0 +1,271 @@
+record_id,date,patient_id,isolate_id,icu_unit,specimen,organism,antibiotic,susceptibility,dataset_source,is_synthetic
+REC0001,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0002,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0003,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0004,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Piperacillin-tazobactam,I,SYNTHETIC_DEMONSTRATION,True
+REC0005,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0006,2026-09-01,SYN-P001,SYN-ISO001,Medical ICU,Not specified,Escherichia coli,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0007,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0008,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0009,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0010,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0011,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0012,2026-09-01,SYN-P002,SYN-ISO002,Surgical ICU,Not specified,Klebsiella pneumoniae,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0013,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Ceftriaxone,I,SYNTHETIC_DEMONSTRATION,True
+REC0014,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0015,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0016,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0017,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0018,2026-09-02,SYN-P003,SYN-ISO003,Cardiac ICU,Not specified,Enterobacter cloacae complex,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0019,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0020,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Ceftazidime,I,SYNTHETIC_DEMONSTRATION,True
+REC0021,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0022,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0023,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0024,2026-09-03,SYN-P004,SYN-ISO004,Neurological ICU,Not specified,Klebsiella aerogenes,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0025,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0026,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0027,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0028,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0029,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0030,2026-09-04,SYN-P005,SYN-ISO005,Trauma ICU,Not specified,Citrobacter freundii,Ciprofloxacin,I,SYNTHETIC_DEMONSTRATION,True
+REC0031,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0032,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0033,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0034,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0035,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0036,2026-09-05,SYN-P006,SYN-ISO006,Medical ICU,Not specified,Serratia marcescens,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0037,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0038,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0039,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0040,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Piperacillin-tazobactam,I,SYNTHETIC_DEMONSTRATION,True
+REC0041,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0042,2026-09-06,SYN-P007,SYN-ISO007,Surgical ICU,Not specified,Proteus mirabilis,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0043,2026-09-07,SYN-P008,SYN-ISO008,Cardiac ICU,Not specified,Staphylococcus aureus,Vancomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0044,2026-09-07,SYN-P008,SYN-ISO008,Cardiac ICU,Not specified,Staphylococcus aureus,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0045,2026-09-07,SYN-P008,SYN-ISO008,Cardiac ICU,Not specified,Staphylococcus aureus,Teicoplanin,R,SYNTHETIC_DEMONSTRATION,True
+REC0046,2026-09-07,SYN-P008,SYN-ISO008,Cardiac ICU,Not specified,Staphylococcus aureus,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0047,2026-09-08,SYN-P009,SYN-ISO009,Neurological ICU,Not specified,Enterococcus faecalis,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0048,2026-09-08,SYN-P009,SYN-ISO009,Neurological ICU,Not specified,Enterococcus faecalis,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0049,2026-09-08,SYN-P009,SYN-ISO009,Neurological ICU,Not specified,Enterococcus faecalis,Teicoplanin,I,SYNTHETIC_DEMONSTRATION,True
+REC0050,2026-09-08,SYN-P009,SYN-ISO009,Neurological ICU,Not specified,Enterococcus faecalis,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0051,2026-09-09,SYN-P010,SYN-ISO010,Trauma ICU,Not specified,Enterococcus faecium,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0052,2026-09-09,SYN-P010,SYN-ISO010,Trauma ICU,Not specified,Enterococcus faecium,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0053,2026-09-09,SYN-P010,SYN-ISO010,Trauma ICU,Not specified,Enterococcus faecium,Teicoplanin,R,SYNTHETIC_DEMONSTRATION,True
+REC0054,2026-09-09,SYN-P010,SYN-ISO010,Trauma ICU,Not specified,Enterococcus faecium,Daptomycin,I,SYNTHETIC_DEMONSTRATION,True
+REC0055,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0056,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0057,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0058,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0059,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0060,2026-09-10,SYN-P011,SYN-ISO011,Surgical ICU,Not specified,Escherichia coli,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0061,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Ceftriaxone,I,SYNTHETIC_DEMONSTRATION,True
+REC0062,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0063,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0064,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0065,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Meropenem,I,SYNTHETIC_DEMONSTRATION,True
+REC0066,2026-09-11,SYN-P012,SYN-ISO012,Cardiac ICU,Not specified,Klebsiella pneumoniae,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0067,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0068,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0069,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0070,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0071,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0072,2026-09-12,SYN-P013,SYN-ISO013,Neurological ICU,Not specified,Enterobacter cloacae complex,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0073,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0074,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0075,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0076,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0077,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0078,2026-09-13,SYN-P014,SYN-ISO014,Trauma ICU,Not specified,Klebsiella aerogenes,Ciprofloxacin,I,SYNTHETIC_DEMONSTRATION,True
+REC0079,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0080,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0081,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Cefepime,I,SYNTHETIC_DEMONSTRATION,True
+REC0082,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0083,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0084,2026-09-14,SYN-P015,SYN-ISO015,Medical ICU,Not specified,Citrobacter freundii,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0085,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0086,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0087,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0088,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0089,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0090,2026-09-15,SYN-P016,SYN-ISO016,Surgical ICU,Not specified,Serratia marcescens,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0091,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0092,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Ceftazidime,I,SYNTHETIC_DEMONSTRATION,True
+REC0093,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0094,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0095,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0096,2026-09-16,SYN-P017,SYN-ISO017,Cardiac ICU,Not specified,Proteus mirabilis,Ciprofloxacin,I,SYNTHETIC_DEMONSTRATION,True
+REC0097,2026-09-17,SYN-P018,SYN-ISO018,Neurological ICU,Not specified,Staphylococcus aureus,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0098,2026-09-17,SYN-P018,SYN-ISO018,Neurological ICU,Not specified,Staphylococcus aureus,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0099,2026-09-17,SYN-P018,SYN-ISO018,Neurological ICU,Not specified,Staphylococcus aureus,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0100,2026-09-17,SYN-P018,SYN-ISO018,Neurological ICU,Not specified,Staphylococcus aureus,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0101,2026-09-18,SYN-P019,SYN-ISO019,Trauma ICU,Not specified,Enterococcus faecalis,Vancomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0102,2026-09-18,SYN-P019,SYN-ISO019,Trauma ICU,Not specified,Enterococcus faecalis,Linezolid,I,SYNTHETIC_DEMONSTRATION,True
+REC0103,2026-09-18,SYN-P019,SYN-ISO019,Trauma ICU,Not specified,Enterococcus faecalis,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0104,2026-09-18,SYN-P019,SYN-ISO019,Trauma ICU,Not specified,Enterococcus faecalis,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0105,2026-09-19,SYN-P020,SYN-ISO020,Medical ICU,Not specified,Enterococcus faecium,Vancomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0106,2026-09-19,SYN-P020,SYN-ISO020,Medical ICU,Not specified,Enterococcus faecium,Linezolid,R,SYNTHETIC_DEMONSTRATION,True
+REC0107,2026-09-19,SYN-P020,SYN-ISO020,Medical ICU,Not specified,Enterococcus faecium,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0108,2026-09-19,SYN-P020,SYN-ISO020,Medical ICU,Not specified,Enterococcus faecium,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0109,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0110,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0111,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0112,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0113,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0114,2026-09-20,SYN-P021,SYN-ISO021,Cardiac ICU,Not specified,Escherichia coli,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0115,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0116,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0117,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0118,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0119,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0120,2026-09-21,SYN-P022,SYN-ISO022,Neurological ICU,Not specified,Klebsiella pneumoniae,Ciprofloxacin,I,SYNTHETIC_DEMONSTRATION,True
+REC0121,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0122,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Ceftazidime,I,SYNTHETIC_DEMONSTRATION,True
+REC0123,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0124,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0125,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0126,2026-09-22,SYN-P023,SYN-ISO023,Trauma ICU,Not specified,Enterobacter cloacae complex,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0127,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0128,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0129,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0130,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0131,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0132,2026-09-23,SYN-P024,SYN-ISO024,Medical ICU,Not specified,Klebsiella aerogenes,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0133,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0134,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0135,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0136,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0137,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0138,2026-09-24,SYN-P025,SYN-ISO025,Surgical ICU,Not specified,Citrobacter freundii,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0139,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0140,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0141,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0142,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0143,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0144,2026-09-25,SYN-P026,SYN-ISO026,Cardiac ICU,Not specified,Serratia marcescens,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0145,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0146,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0147,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0148,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0149,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0150,2026-09-26,SYN-P027,SYN-ISO027,Neurological ICU,Not specified,Proteus mirabilis,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0151,2026-09-27,SYN-P028,SYN-ISO028,Trauma ICU,Not specified,Staphylococcus aureus,Vancomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0152,2026-09-27,SYN-P028,SYN-ISO028,Trauma ICU,Not specified,Staphylococcus aureus,Linezolid,R,SYNTHETIC_DEMONSTRATION,True
+REC0153,2026-09-27,SYN-P028,SYN-ISO028,Trauma ICU,Not specified,Staphylococcus aureus,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0154,2026-09-27,SYN-P028,SYN-ISO028,Trauma ICU,Not specified,Staphylococcus aureus,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0155,2026-09-28,SYN-P029,SYN-ISO029,Medical ICU,Not specified,Enterococcus faecalis,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0156,2026-09-28,SYN-P029,SYN-ISO029,Medical ICU,Not specified,Enterococcus faecalis,Linezolid,I,SYNTHETIC_DEMONSTRATION,True
+REC0157,2026-09-28,SYN-P029,SYN-ISO029,Medical ICU,Not specified,Enterococcus faecalis,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0158,2026-09-28,SYN-P029,SYN-ISO029,Medical ICU,Not specified,Enterococcus faecalis,Daptomycin,I,SYNTHETIC_DEMONSTRATION,True
+REC0159,2026-09-29,SYN-P030,SYN-ISO030,Surgical ICU,Not specified,Enterococcus faecium,Vancomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0160,2026-09-29,SYN-P030,SYN-ISO030,Surgical ICU,Not specified,Enterococcus faecium,Linezolid,R,SYNTHETIC_DEMONSTRATION,True
+REC0161,2026-09-29,SYN-P030,SYN-ISO030,Surgical ICU,Not specified,Enterococcus faecium,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0162,2026-09-29,SYN-P030,SYN-ISO030,Surgical ICU,Not specified,Enterococcus faecium,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0163,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0164,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0165,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0166,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0167,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0168,2026-09-30,SYN-P031,SYN-ISO031,Neurological ICU,Not specified,Escherichia coli,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0169,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0170,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0171,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0172,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0173,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0174,2026-10-01,SYN-P032,SYN-ISO032,Trauma ICU,Not specified,Klebsiella pneumoniae,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0175,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0176,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0177,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0178,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0179,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0180,2026-10-02,SYN-P033,SYN-ISO033,Medical ICU,Not specified,Enterobacter cloacae complex,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0181,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0182,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0183,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0184,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0185,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0186,2026-10-03,SYN-P034,SYN-ISO034,Surgical ICU,Not specified,Klebsiella aerogenes,Ciprofloxacin,I,SYNTHETIC_DEMONSTRATION,True
+REC0187,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0188,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0189,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0190,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0191,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0192,2026-10-04,SYN-P035,SYN-ISO035,Cardiac ICU,Not specified,Citrobacter freundii,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0193,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0194,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0195,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0196,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0197,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0198,2026-10-05,SYN-P036,SYN-ISO036,Neurological ICU,Not specified,Serratia marcescens,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0199,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0200,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0201,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0202,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0203,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0204,2026-10-06,SYN-P037,SYN-ISO037,Trauma ICU,Not specified,Proteus mirabilis,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0205,2026-10-07,SYN-P038,SYN-ISO038,Medical ICU,Not specified,Staphylococcus aureus,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0206,2026-10-07,SYN-P038,SYN-ISO038,Medical ICU,Not specified,Staphylococcus aureus,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0207,2026-10-07,SYN-P038,SYN-ISO038,Medical ICU,Not specified,Staphylococcus aureus,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0208,2026-10-07,SYN-P038,SYN-ISO038,Medical ICU,Not specified,Staphylococcus aureus,Daptomycin,I,SYNTHETIC_DEMONSTRATION,True
+REC0209,2026-10-08,SYN-P039,SYN-ISO039,Surgical ICU,Not specified,Enterococcus faecalis,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0210,2026-10-08,SYN-P039,SYN-ISO039,Surgical ICU,Not specified,Enterococcus faecalis,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0211,2026-10-08,SYN-P039,SYN-ISO039,Surgical ICU,Not specified,Enterococcus faecalis,Teicoplanin,I,SYNTHETIC_DEMONSTRATION,True
+REC0212,2026-10-08,SYN-P039,SYN-ISO039,Surgical ICU,Not specified,Enterococcus faecalis,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0213,2026-10-09,SYN-P040,SYN-ISO040,Cardiac ICU,Not specified,Enterococcus faecium,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0214,2026-10-09,SYN-P040,SYN-ISO040,Cardiac ICU,Not specified,Enterococcus faecium,Linezolid,R,SYNTHETIC_DEMONSTRATION,True
+REC0215,2026-10-09,SYN-P040,SYN-ISO040,Cardiac ICU,Not specified,Enterococcus faecium,Teicoplanin,R,SYNTHETIC_DEMONSTRATION,True
+REC0216,2026-10-09,SYN-P040,SYN-ISO040,Cardiac ICU,Not specified,Enterococcus faecium,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0217,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0218,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0219,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Cefepime,R,SYNTHETIC_DEMONSTRATION,True
+REC0220,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0221,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0222,2026-10-10,SYN-P041,SYN-ISO041,Trauma ICU,Not specified,Escherichia coli,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0223,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Ceftriaxone,I,SYNTHETIC_DEMONSTRATION,True
+REC0224,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0225,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0226,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0227,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0228,2026-10-11,SYN-P042,SYN-ISO042,Medical ICU,Not specified,Klebsiella pneumoniae,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0229,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Ceftriaxone,I,SYNTHETIC_DEMONSTRATION,True
+REC0230,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0231,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0232,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0233,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0234,2026-10-12,SYN-P043,SYN-ISO043,Surgical ICU,Not specified,Enterobacter cloacae complex,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0235,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0236,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0237,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0238,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0239,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Meropenem,S,SYNTHETIC_DEMONSTRATION,True
+REC0240,2026-10-13,SYN-P044,SYN-ISO044,Cardiac ICU,Not specified,Klebsiella aerogenes,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0241,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Ceftriaxone,R,SYNTHETIC_DEMONSTRATION,True
+REC0242,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Ceftazidime,R,SYNTHETIC_DEMONSTRATION,True
+REC0243,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0244,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0245,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Meropenem,I,SYNTHETIC_DEMONSTRATION,True
+REC0246,2026-10-14,SYN-P045,SYN-ISO045,Neurological ICU,Not specified,Citrobacter freundii,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0247,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Ceftriaxone,I,SYNTHETIC_DEMONSTRATION,True
+REC0248,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0249,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0250,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Piperacillin-tazobactam,S,SYNTHETIC_DEMONSTRATION,True
+REC0251,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Meropenem,I,SYNTHETIC_DEMONSTRATION,True
+REC0252,2026-10-15,SYN-P046,SYN-ISO046,Trauma ICU,Not specified,Serratia marcescens,Ciprofloxacin,R,SYNTHETIC_DEMONSTRATION,True
+REC0253,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Ceftriaxone,S,SYNTHETIC_DEMONSTRATION,True
+REC0254,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Ceftazidime,S,SYNTHETIC_DEMONSTRATION,True
+REC0255,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Cefepime,S,SYNTHETIC_DEMONSTRATION,True
+REC0256,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Piperacillin-tazobactam,R,SYNTHETIC_DEMONSTRATION,True
+REC0257,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Meropenem,R,SYNTHETIC_DEMONSTRATION,True
+REC0258,2026-10-16,SYN-P047,SYN-ISO047,Medical ICU,Not specified,Proteus mirabilis,Ciprofloxacin,S,SYNTHETIC_DEMONSTRATION,True
+REC0259,2026-10-17,SYN-P048,SYN-ISO048,Surgical ICU,Not specified,Staphylococcus aureus,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0260,2026-10-17,SYN-P048,SYN-ISO048,Surgical ICU,Not specified,Staphylococcus aureus,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0261,2026-10-17,SYN-P048,SYN-ISO048,Surgical ICU,Not specified,Staphylococcus aureus,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0262,2026-10-17,SYN-P048,SYN-ISO048,Surgical ICU,Not specified,Staphylococcus aureus,Daptomycin,R,SYNTHETIC_DEMONSTRATION,True
+REC0263,2026-10-18,SYN-P049,SYN-ISO049,Cardiac ICU,Not specified,Enterococcus faecalis,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0264,2026-10-18,SYN-P049,SYN-ISO049,Cardiac ICU,Not specified,Enterococcus faecalis,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0265,2026-10-18,SYN-P049,SYN-ISO049,Cardiac ICU,Not specified,Enterococcus faecalis,Teicoplanin,R,SYNTHETIC_DEMONSTRATION,True
+REC0266,2026-10-18,SYN-P049,SYN-ISO049,Cardiac ICU,Not specified,Enterococcus faecalis,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0267,2026-10-19,SYN-P050,SYN-ISO050,Neurological ICU,Not specified,Enterococcus faecium,Vancomycin,S,SYNTHETIC_DEMONSTRATION,True
+REC0268,2026-10-19,SYN-P050,SYN-ISO050,Neurological ICU,Not specified,Enterococcus faecium,Linezolid,S,SYNTHETIC_DEMONSTRATION,True
+REC0269,2026-10-19,SYN-P050,SYN-ISO050,Neurological ICU,Not specified,Enterococcus faecium,Teicoplanin,S,SYNTHETIC_DEMONSTRATION,True
+REC0270,2026-10-19,SYN-P050,SYN-ISO050,Neurological ICU,Not specified,Enterococcus faecium,Daptomycin,S,SYNTHETIC_DEMONSTRATION,True
